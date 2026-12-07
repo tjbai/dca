@@ -1,0 +1,2 @@
+2026-12-07 06:52:47,107 - INFO - market price for BTC-USD is 48208.88
+2026-12-07 06:52:47,729 - ERROR - failed to create order... {'error': 'INSUFFICIENT_FUND', 'message': 'Insufficient balance in source account', 'error_details': '', 'preview_failure_reason': 'PREVIEW_INSUFFICIENT_FUND'}
